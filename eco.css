@@ -1,0 +1,31 @@
+        body {
+            background-color: #396456;
+            padding: 40px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .form-container {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            margin-top: 10px;
+            font-weight: 600;
+        }
+
+        #error-msg {
+            color: #dc3545;
+            display: none;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        #bill-result {
+            display: none;
+            margin-top: 20px;
+        }
